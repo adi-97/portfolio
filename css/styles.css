@@ -86,7 +86,7 @@ header nav a.on{box-shadow:0 1px 0 var(--gold)}
 @media(max-width:760px){
   #hero{min-height:0;padding-top:5rem}
   .hero-grid{grid-template-columns:1fr;gap:.5rem}
-  .me{order:-1;width:187px;margin:0}
+  .me{order:-1;width:187px;margin:0;justify-self:center}
 }
 
 .about{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(2rem,5vw,4.5rem);align-items:start}
@@ -110,7 +110,7 @@ header nav a.on{box-shadow:0 1px 0 var(--gold)}
 .skill h3{font-size:.95rem;font-weight:600}
 .skill p{color:var(--muted);font-size:.93rem}
 .skill p span{white-space:nowrap}
-.skill p span+span::before{content:"/";margin:0 .6rem;color:var(--line2)}
+.skill p span:not(:last-child)::after{content:"·";margin:0 .3rem 0 .6rem;color:var(--dim)}
 @media(max-width:700px){.skill,.row{grid-template-columns:1fr;gap:.2rem}}
 
 #impact{padding:1.2rem 0;overflow:hidden}

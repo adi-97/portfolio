@@ -49,6 +49,28 @@
     me.addEventListener('pointerenter', wave);
   }
 
+  const roles = $$('.role');
+  const blocks = $$('.doc .d-blk');
+  const extract = r => {
+    const b = blocks[roles.indexOf(r)];
+    const d = b && b.getBoundingClientRect();
+    if (still || !d || !d.width) { r.classList.add('in'); return; }
+    b.classList.add('on');
+    setTimeout(() => {
+      const g = r.getBoundingClientRect(), s = b.getBoundingClientRect();
+      r.style.transform = `translate(${s.left - g.left}px, ${s.top - g.top}px) scale(${s.width / g.width}, ${s.height / g.height})`;
+      r.getBoundingClientRect();
+      r.classList.add('fly');
+      r.getBoundingClientRect();
+      r.style.transform = '';
+      r.classList.add('in');
+    }, 250);
+  };
+  const rio = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { rio.unobserve(e.target); extract(e.target); }
+  }), { threshold: 0.2 });
+  roles.forEach(r => { r.classList.add('wait'); rio.observe(r); });
+
   document.addEventListener('pointermove', e => {
     const c = e.target.closest && e.target.closest('.spot');
     if (!c) return;

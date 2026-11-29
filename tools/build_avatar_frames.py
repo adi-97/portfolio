@@ -12,6 +12,8 @@ CHECK = Path(tempfile.gettempdir()) / "avatar_check.png"
 BOX = (130, 60, 860, 1024)
 WATERMARK = (slice(860, 960), slice(860, 960))
 WIDTH = 720
+MOLE = {"rest": (130, 830), "blink": (130, 830), "up": (42, 678), "left": (42, 678), "right": (42, 678)}
+MOLE_R = 3.2
 FRAMES = {"rest": "rest", "wave_up": "up", "wave_left": "left", "wave_right": "right", "blink": "blink"}
 
 
@@ -36,6 +38,21 @@ def cutout(path):
     return rgba.crop(BOX)
 
 
+def mole(im, key):
+    x, y = MOLE[key]
+    r = MOLE_R
+    k = 4
+    dot = Image.new("L", (im.width * k, im.height * k), 0)
+    ImageDraw.Draw(dot).ellipse(((x - r) * k, (y - r * 0.85) * k, (x + r) * k, (y + r * 0.85) * k), fill=215)
+    dot = dot.resize(im.size, Image.LANCZOS).filter(ImageFilter.GaussianBlur(0.6))
+    ink = Image.new("RGBA", im.size, (62, 34, 22, 0))
+    ink.putalpha(dot)
+    out = im.copy()
+    out.alpha_composite(ink)
+    out.putalpha(im.getchannel("A"))
+    return out
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     previews, total = [], 0
@@ -43,6 +60,7 @@ def main():
         im = cutout(SRC / f"{src}.png")
         im = im.resize((WIDTH, round(im.height * WIDTH / im.width)), Image.LANCZOS)
         im = im.filter(ImageFilter.UnsharpMask(radius=1.2, percent=60, threshold=2))
+        im = mole(im, key)
         dst = OUT / f"{key}.webp"
         im.save(dst, "WEBP", quality=86, alpha_quality=90, method=6)
         total += dst.stat().st_size

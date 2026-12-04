@@ -122,16 +122,7 @@ header nav a.on{box-shadow:0 1px 0 var(--gold)}
 
 .promo{font:500 .75rem var(--mono);color:var(--dim);margin:-.4rem 0 1.2rem}
 .promo b{font-weight:500;color:var(--muted)}
-.promo b.top{color:var(--gold)}
-.promo + .lede{margin-bottom:1.1rem}
-.flow{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:2rem}
-.flow li{display:grid;align-content:start;gap:.35rem;padding:.95rem 1.1rem 1rem;border-left:1px solid var(--line);position:relative}
-.flow li:first-child{border-left:0;padding-left:0}
-.flow li:not(:last-child)::after{content:"→";position:absolute;right:-.45rem;top:.85rem;font:500 .75rem var(--mono);color:var(--fire);background:var(--bg);padding:0 .1rem}
-.flow b{font:500 .74rem var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
-.flow span{font-size:.86rem;color:var(--muted);line-height:1.5}
-@media(max-width:860px){.flow{grid-template-columns:1fr}.flow li{grid-template-columns:7rem 1fr;border-left:0;border-top:1px solid var(--line);padding:.7rem 0}.flow li:first-child{border-top:0}.flow li::after{display:none}}
-.exp{display:grid;grid-template-columns:1fr 210px;gap:3rem;align-items:start}
+.promo b.top{color:var(--gold)}.exp{display:grid;grid-template-columns:1fr 210px;gap:3rem;align-items:start}
 .src{position:sticky;top:6rem;display:grid;gap:.6rem}
 .doc{display:flex;flex-direction:column;gap:5px;aspect-ratio:1/1.414;padding:18px 16px;overflow:hidden;background:#d9d2c3;border-radius:2px;box-shadow:0 18px 40px rgba(0,0,0,.55);transition:transform .25s}
 .doc:hover{transform:translateY(-3px)}

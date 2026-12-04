@@ -30,7 +30,7 @@
     <div class="meta">Bengaluru, India</div>
     <h1 class="hero-name">Aditya Ravi</h1>
     <div class="hero-role">Engineer <span>&amp;</span> Applied AI</div>
-    <p class="hero-sub">Engineer with 6+ years building production AI systems: document AI, GenAI pipelines and the cloud platforms around them. I came into software from biotechnology and marine biology.</p>
+    <p class="hero-sub">Engineer with 6+ years building production AI systems for document digitisation: OCR, classification, data extraction, GenAI pipelines and the cloud platforms around them. I came into software from biotechnology and marine biology.</p>
     <div class="cta">
       <div class="btns">
         <a class="btn" href="#projects">View projects</a>
@@ -58,7 +58,7 @@
     <div class="sh"><h2 class="reveal">About</h2></div>
     <div class="about">
       <div>
-        <p class="intro reveal">I lead the engineering of AI systems that run in production: ML models and GenAI pipelines, and the APIs, apps and cloud infrastructure around them. My background in life sciences means I still enjoy problems where data science meets biology.</p>
+        <p class="intro reveal">I lead the engineering of AI systems that run in production, mostly for document digitisation: OCR, document classification and data extraction at scale, plus the GenAI pipelines, APIs and cloud infrastructure around them. My background in life sciences means I still enjoy problems where data science meets biology.</p>
         <div class="rows reveal">
           <div class="row"><div class="yr">2021 – Present</div><div><h4>IHX (a Perfios company)</h4><p>Python Developer, then Senior Software Engineer, then Tech Lead.</p></div></div>
           <div class="row"><div class="yr">2021</div><div><h4>PG Diploma, Big Data Biology</h4><p>IBAB / IIIT-B. Graduated as Best Outgoing Student.</p></div></div>
@@ -72,7 +72,7 @@
           <dt>Role</dt><dd>Tech Lead, Applied AI</dd>
           <dt>Company</dt><dd>IHX (a Perfios company)</dd>
           <dt>Location</dt><dd>Bengaluru, India</dd>
-          <dt>Focus</dt><dd>Document AI, LLM pipelines, AI agents, platform reliability</dd>
+          <dt>Focus</dt><dd>Document digitisation, classification and extraction, LLM pipelines, AI agents</dd>
           <dt>Languages</dt><dd>Python, SQL, JavaScript, TypeScript</dd>
           <dt>Outside work</dt><dd>Runs Padhivon, a tech and biology explainer page. Movie buff.</dd>
         </dl>
@@ -85,7 +85,7 @@
   <div class="wrap">
     <div class="sh"><h2 class="reveal">Technical <em>skills</em></h2></div>
     <div class="reveal">
-      <div class="skill"><h3>Applied AI &amp; ML</h3><p><span>LLMs: Gemini, OpenAI, Claude</span> <span>AI agents</span> <span>MCP</span> <span>RAG</span> <span>Prompt engineering</span> <span>Fine-tuning</span> <span>NLP</span> <span>OCR &amp; document AI</span> <span>PyTorch</span> <span>scikit-learn</span></p></div>
+      <div class="skill"><h3>Applied AI &amp; ML</h3><p><span>LLMs: Gemini, OpenAI, Claude</span> <span>AI agents</span> <span>MCP</span> <span>RAG</span> <span>Prompt engineering</span> <span>Fine-tuning</span> <span>NLP</span> <span>OCR &amp; document AI</span> <span>Document classification</span> <span>PyTorch</span> <span>scikit-learn</span></p></div>
       <div class="skill"><h3>Backend</h3><p><span>Python</span> <span>FastAPI</span> <span>Django</span> <span>Flask</span> <span>Node.js</span> <span>Microservices</span> <span>REST APIs</span> <span>SQLAlchemy</span></p></div>
       <div class="skill"><h3>Cloud &amp; DevOps</h3><p><span>AWS</span> <span>Azure</span> <span>Docker</span> <span>Kubernetes</span> <span>Netflix Conductor</span> <span>OpenTelemetry</span> <span>Grafana</span> <span>CI/CD</span></p></div>
       <div class="skill"><h3>Data</h3><p><span>MongoDB</span> <span>PostgreSQL</span> <span>Elasticsearch</span> <span>Redis</span> <span>SQLite</span> <span>pandas</span> <span>Web scraping</span> <span>Statistical analysis</span></p></div>
@@ -97,8 +97,8 @@
 
 <section id="impact" aria-label="Focus areas">
   <div class="marquee-wrap" aria-hidden="true"><div class="marquee">
-    <span>Document AI</span><span>GenAI pipelines</span><span>AI agents</span><span>Kubernetes</span><span>Netflix Conductor</span><span>AWS Textract</span><span>Gemini</span><span>OCR</span><span>RAG</span><span>MCP</span>
-    <span>Document AI</span><span>GenAI pipelines</span><span>AI agents</span><span>Kubernetes</span><span>Netflix Conductor</span><span>AWS Textract</span><span>Gemini</span><span>OCR</span><span>RAG</span><span>MCP</span>
+    <span>Digitisation</span><span>OCR</span><span>Document classification</span><span>Data extraction</span><span>AWS Textract</span><span>Gemini</span><span>GenAI pipelines</span><span>AI agents</span><span>Kubernetes</span><span>Netflix Conductor</span>
+    <span>Digitisation</span><span>OCR</span><span>Document classification</span><span>Data extraction</span><span>AWS Textract</span><span>Gemini</span><span>GenAI pipelines</span><span>AI agents</span><span>Kubernetes</span><span>Netflix Conductor</span>
   </div></div>
 </section>
 
@@ -106,6 +106,14 @@
   <div class="wrap">
     <div class="sh"><h2 class="reveal">Experience</h2></div>
     <div class="promo reveal"><b>Python Developer</b> → <b>Senior Software Engineer</b> → <b class="top">Tech Lead</b></div>
+    <p class="lede reveal">Most of my work is document digitisation: turning scanned documents into data that systems can use. I have built or led every stage of that pipeline.</p>
+    <ol class="flow reveal" aria-label="Document pipeline">
+      <li><b>Digitise</b><span>In-house OCR engine, trained on data from an annotation tool I built.</span></li>
+      <li><b>Classify</b><span>ML classifiers on vectorizers sort incoming documents by type.</span></li>
+      <li><b>Extract</b><span>AWS Textract and Gemini pull structured fields, in multiple languages.</span></li>
+      <li><b>Validate</b><span>Regression tests, tracing and alerts keep accuracy and uptime in check.</span></li>
+      <li><b>Deliver</b><span>Netflix Conductor pipelines and services hand the data to clients.</span></li>
+    </ol>
     <div class="exp">
     <div class="roles">
       <article class="role current">
@@ -116,11 +124,12 @@
           <div class="fld blk"><span class="tag" aria-hidden="true">highlights</span>
           <ul>
             <li>Led the core document extraction platform to 75% straight-through processing on 7,000+ cases a day, in multiple languages.</li>
-            <li>Built a GenAI pipeline on AWS Textract and Gemini, halving prompt size to cut costs.</li>
+            <li>Built ML classifiers on vectorizers to categorise incoming document types before extraction.</li>
+            <li>Built a GenAI extraction pipeline on AWS Textract and Gemini, halving prompt size to cut costs.</li>
             <li>Connected cross-organisation pipelines on Netflix Conductor and built the services that deliver data to clients.</li>
             <li>Kept Kubernetes microservices healthy with tracing, alerting, dashboards and regression testing.</li>
+            <li>Built AI agent prototypes, document tools and internal apps.</li>
             <li>Built drug price indicator: a price comparison pipeline on web-scraped pharmacy data.</li>
-            <li>Built ML classifiers on vectorizers to categorise document types, plus AI agent prototypes, document tools and internal apps.</li>
             <li>Own code reviews and releases. Mentor interns and juniors on production pipelines and engineering practice.</li>
             <li>Handle customer escalations end to end, and run product demos for clients and stakeholders.</li>
           </ul>
@@ -172,27 +181,30 @@
       <article class="poster spot reveal"><div class="top"><span class="meta">AI tooling</span><div class="links"><a class="tl" href="https://github.com/adi-97/model-optimizer-toolkit" target="_blank" rel="noopener">Code ↗</a></div></div>
         <h3>LLM Token-Cost Optimiser</h3><p>A toolkit that cuts and measures the token cost of AI coding work. Techniques are stacked as switchable layers, with a cost ledger, a model-tier classifier and a benchmark harness.</p>
         <div class="stack">Python · Starlette · PyTorch classifier · Claude Code hooks</div></article>
-      <article class="poster spot reveal d1"><div class="top"><span class="meta">Bioinformatics</span></div>
-        <h3>Gene Expression Toolkit</h3><p>Turns a raw-count gene expression matrix into an HTML research report: QC, differential expression, PCA, biomarkers, a cross-validated classifier and pathway enrichment.</p>
-        <div class="stack">Python · NumPy · pandas · SciPy · scikit-learn</div></article>
-      <article class="poster spot reveal d2"><div class="top"><span class="meta">Cheminformatics · ML</span><div class="links"><a class="tl" href="https://github.com/adi-97/carcinogencity-prediction" target="_blank" rel="noopener">Code ↗</a></div></div>
+      <article class="poster spot reveal d1"><div class="top"><span class="meta">Cheminformatics · ML</span><div class="links"><a class="tl" href="https://github.com/adi-97/carcinogencity-prediction" target="_blank" rel="noopener">Code ↗</a></div></div>
         <h3>Carcinogenicity Prediction</h3><p>Predicts whether a chemical is carcinogenic. I scraped the training data from several sources, computed molecular properties with RDKit and selected features by random-forest importance. The model is served through a FastAPI service and a Streamlit app.</p>
         <div class="stack">Python · RDKit · Random forest · FastAPI · Streamlit</div></article>
+      <article class="poster spot reveal"><div class="top"><span class="meta">Bioinformatics</span></div>
+        <h3>Gene Expression Toolkit</h3><p>Turns a raw-count gene expression matrix into an HTML research report: QC, differential expression, PCA, biomarkers, a cross-validated classifier and pathway enrichment.</p>
+        <div class="stack">Python · NumPy · pandas · SciPy · scikit-learn</div></article>
+      <article class="poster spot reveal d1"><div class="top"><span class="meta">Scientific tooling</span><div class="links"><a class="tl" href="https://github.com/adi-97/spectra-playground" target="_blank" rel="noopener">Code ↗</a></div></div>
+        <h3>Spectra Playground</h3><p>A desktop app that turns FTIR and XRD instrument files into publication-style figures: one per sample, a stacked comparison and a CSV of labelled peaks. It reads JASCO, Bruker and plain x,y files, with automatic peak picking and baseline correction.</p>
+        <div class="stack">Python · Tkinter · NumPy · SciPy · Matplotlib</div></article>
     </div>
 
     <h3 class="sub reveal">Utility apps</h3>
     <p class="lede sub-lede reveal">Small apps I built for family and friends to help with everyday tasks.</p>
     <div class="utils reveal">
-      <div class="util"><h4>T±ck</h4><p>A fast, mobile-first tap counter.</p>
-        <div class="links"><a class="tl" href="https://adi-97.github.io/counter-tick/" target="_blank" rel="noopener">Open app ↗</a><a class="tl" href="https://github.com/adi-97/counter-tick" target="_blank" rel="noopener">Code ↗</a></div></div>
-      <div class="util"><h4>Bell Sounds</h4><p>Temple bells synthesised in the browser. Tap, swipe or shake to ring.</p>
-        <div class="links"><a class="tl" href="https://adi-97.github.io/bell-sounds/" target="_blank" rel="noopener">Open app ↗</a><a class="tl" href="https://github.com/adi-97/bell-sounds" target="_blank" rel="noopener">Code ↗</a></div></div>
       <div class="util"><h4>Gift Track</h4><p>An offline gift log with on-device OCR and PDF export, for web, Android and iOS.</p>
         <div class="links"><a class="tl" href="https://github.com/adi-97/gift-track" target="_blank" rel="noopener">Code ↗</a></div></div>
       <div class="util"><h4>Todo</h4><p>A desktop to-do app with Personal and Work spaces.</p>
         <div class="links"><a class="tl" href="https://github.com/adi-97/to-do" target="_blank" rel="noopener">Code ↗</a></div></div>
       <div class="util"><h4>Desktop Pet</h4><p>An animated pet that lives on your desktop, with reminders and a focus timer.</p>
         <div class="links"><a class="tl" href="https://github.com/adi-97/desktop-pet" target="_blank" rel="noopener">Code ↗</a></div></div>
+      <div class="util"><h4>T±ck</h4><p>A fast, mobile-first tap counter.</p>
+        <div class="links"><a class="tl" href="https://adi-97.github.io/counter-tick/" target="_blank" rel="noopener">Open app ↗</a><a class="tl" href="https://github.com/adi-97/counter-tick" target="_blank" rel="noopener">Code ↗</a></div></div>
+      <div class="util"><h4>Bell Sounds</h4><p>Temple bells synthesised in the browser. Tap, swipe or shake to ring.</p>
+        <div class="links"><a class="tl" href="https://adi-97.github.io/bell-sounds/" target="_blank" rel="noopener">Open app ↗</a><a class="tl" href="https://github.com/adi-97/bell-sounds" target="_blank" rel="noopener">Code ↗</a></div></div>
     </div>
   </div>
 </section>
